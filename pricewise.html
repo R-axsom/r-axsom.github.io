@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pricewise | Robert Axsom</title>
+  <meta name="description" content="A deal finder that shows what a shopper needs to buy, which coupons apply, and the estimated checkout total.">
+  <meta property="og:title" content="Pricewise | Robert Axsom">
+  <meta property="og:description" content="A deal finder that shows what a shopper needs to buy, which coupons apply, and the estimated checkout total.">
+  <meta property="og:image" content="https://r-axsom.github.io/assets/pricewise-discover.webp">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="icon" href="assets/mark.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="frame">
+    <header class="nav"><a class="brand" href="index.html" aria-label="Robert Axsom, portfolio home"><span aria-hidden="true" class="monogram">ra</span><span>Robert Axsom</span></a><nav aria-label="Main navigation"><a href="index.html#work">Projects</a><a href="index.html#about">About</a><a href="mailto:robert.axsom@gmail.com">Contact</a></nav></header>
+    <main id="main">
+      <header class="details-head">
+        <a class="back" href="index.html#work">All projects</a>
+        <div class="kicker">Full-stack development / retail offers</div>
+        <h1>Pricewise</h1>
+        <p class="lead">I built Pricewise to answer a practical shopping question. If I use this offer, what do I need to buy and what should I expect to pay? Shoppers can search across selected retailers and see the purchase requirements alongside the estimated checkout total.</p>
+        <div class="skills"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Cloudflare Workers</span></div>
+        <div class="actions"><a class="button" href="https://pricewise-deal-journal.robert-axsom.chatgpt.site">Open Pricewise</a></div>
+      </header>
+      <figure class="detail-media">
+        <img src="assets/pricewise-discover.webp" width="1200" height="750" style="height:auto" alt="Pricewise Discover shows a product search, tabs for sales and price drops, and filters for category, retailer, and checkout total.">
+        <figcaption>On Discover, a shopper can search for a product or coupon code, choose a store, and narrow the results to offers under a checkout limit.</figcaption>
+      </figure>
+      <section class="detail">
+        <h2>What it costs to use an offer</h2>
+        <div><p>A coupon can require several items or apply only to eligible shoppers. Pricewise shows these terms alongside the advertised price. Shoppers can narrow the list to a particular store, product category, or checkout total before deciding whether an offer fits their shopping list.</p></div>
+      </section>
+      <section class="detail">
+        <h2>How a price drop qualifies</h2>
+        <div><p>I gave advertised sales and price drops separate views. An offer can appear as a price drop when the latest price is under 36 hours old and at least 5% below the historical comparison price. That comparison requires at least five observations spanning 14 days, so a single sale label cannot establish a price trend.</p></div>
+      </section>
+      <figure class="detail-media">
+        <img src="assets/pricewise-offers.webp" width="1079" height="728" style="height:auto" loading="lazy" alt="Food Giant lists salad dressing at $1.99 or $1.49 with a digital coupon. Beside it, Ace Hardware lists a $9.99 pen light with the store price marked unconfirmed.">
+        <figcaption>Food Giant’s advertised $1.99 dressing comes to $1.49 with an eligible digital coupon. Alongside it, the Ace Hardware listing identifies its price as a weekly ad offer and links back to the circular.</figcaption>
+      </figure>
+      <nav class="detailnav" aria-label="More projects"><a class="textlink" href="index.html#work">All projects</a><a class="textlink" href="graphics-generator.html">Next project · Automatic Graphics Generator</a></nav>
+    </main>
+    <footer class="footer"><span class="tiny">Robert Axsom · Gulfport, Mississippi</span><a class="textlink" href="mailto:robert.axsom@gmail.com">robert.axsom@gmail.com</a></footer>
+  </div>
+</body>
+</html>
