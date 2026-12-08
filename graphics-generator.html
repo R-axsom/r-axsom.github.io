@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Automatic Graphics Generator | Robert Axsom</title>
-  <meta name="description" content="A Windows tool for generating game art in batches with local FLUX models, then reviewing and retrying individual drafts.">
+  <meta name="description" content="A Windows tool for generating character portraits, full-body characters, and loot with local FLUX models, then reviewing the artwork for use in a game.">
   <meta property="og:title" content="Automatic Graphics Generator | Robert Axsom">
-  <meta property="og:description" content="A Windows tool for generating game art in batches with local FLUX models, then reviewing and retrying individual drafts.">
-  <meta property="og:image" content="https://r-axsom.github.io/assets/generator-review.webp">
+  <meta property="og:description" content="A Windows tool for generating character portraits, full-body characters, and loot with local FLUX models, then reviewing the artwork for use in a game.">
+  <meta property="og:image" content="https://r-axsom.github.io/assets/scout-review.webp">
   <meta name="theme-color" content="#faf9f5">
   <link rel="icon" href="assets/mark.png">
   <link rel="stylesheet" href="style.css">
@@ -21,12 +21,12 @@
         <a class="back" href="index.html#work">All projects</a>
         <div class="kicker">Local AI / game art automation</div>
         <h1>Automatic Graphics Generator</h1>
-        <p class="lead">I built Local Art to turn a list of game assets into a queue of illustrations I can review. I can generate different versions of a subject, compare the drafts, and retry individual images.</p>
+        <p class="lead">I built Local Art to turn a list of game assets into a queue of illustrations. I use it for character portraits, full-body characters, and loot. I can generate variations of each subject and review the artwork before it goes into the game.</p>
         <div class="skills"><span class="tag">C# / .NET 9</span><span class="tag">PowerShell / Windows Forms</span><span class="tag">Python</span><span class="tag">FLUX</span></div>
       </header>
       <figure class="detail-media">
-        <img src="assets/generator-review.webp" width="756" height="510" style="height:auto" alt="Local Art shows the same teal gemstone ring against white and checkerboard backgrounds in its review gallery.">
-        <figcaption>An unreviewed loot draft on two backgrounds. The checkerboard helps me inspect the transparent edges.</figcaption>
+        <img src="assets/scout-review.webp" width="755" height="550" style="height:auto" alt="The review window shows a full-body scout in a green tunic beside its transparent cutout. The scout is approved and in the game.">
+        <figcaption>The review gallery shows the original scout beside its cutout. The checkerboard makes the edges visible, and the status shows that the scout was approved and added to the game.</figcaption>
       </figure>
       <section class="detail">
         <h2>Building a batch</h2>
@@ -37,8 +37,8 @@
         <div><p>The tool runs technical checks and can use a local vision model to flag drafts for review. I decide which images to approve, hold, reject, or retry. Each output retains its prompt, seed, and review metadata so I can trace how a particular asset was made.</p></div>
       </section>
       <figure class="detail-media">
-        <img src="assets/generator-controls.webp" width="604" height="642" style="height:auto" loading="lazy" alt="The Local Art dashboard displays four loot drafts and controls for generating a batch.">
-        <figcaption>The batch dashboard shows four generated loot drafts. I can review them before deciding which to keep.</figcaption>
+        <img src="assets/character-portrait-dashboard.webp" width="615" height="614" style="height:auto" loading="lazy" alt="The generator dashboard shows an approved dark-haired character portrait framed by blue-white flames, alongside separate loot previews.">
+        <figcaption>This approved character portrait appears in the generator alongside recent loot drafts. The controls below let me choose the world, subject, variation, and effect for the next batch.</figcaption>
       </figure>
       <nav class="detailnav" aria-label="More projects"><a class="textlink" href="index.html#work">All projects</a><a class="textlink" href="hollowmere.html">Next project · The Lanterns of Hollowmere</a></nav>
     </main>

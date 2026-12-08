@@ -19,6 +19,9 @@
     .project-gallery .thumb { aspect-ratio: 16/9; background: #e8eeef; }
     .project-gallery .thumb img { object-fit: contain; }
     .project-gallery h2 { margin: .45rem 0 .65rem; font-size: clamp(1.7rem, 3vw, 2.45rem); }
+    .character-example { margin-top: 1rem; }
+    .character-example summary { cursor: pointer; color: var(--blue); }
+    .character-example img { display: block; margin-top: .75rem; width: 100%; height: auto; }
     .project-gallery .kicker { color: var(--blue); }
     @media (max-width: 720px) {
       .project-gallery { grid-template-columns: 1fr; gap: 2.4rem; }
@@ -54,11 +57,15 @@
       </article>
       <article class="card" id="graphics-generator">
         <div class="thumb">
-          <img src="assets/generator-review.webp" width="756" height="510" loading="lazy" alt="Local Art shows the same teal gemstone ring against white and checkerboard backgrounds in its review gallery.">
+          <img src="assets/scout-review.webp" width="755" height="550" loading="lazy" alt="The review window shows a full-body scout in a green tunic beside its transparent cutout. The scout is approved and in the game.">
         </div>
         <div class="kicker">C# · .NET 9 · Python · FLUX</div>
         <h2>Automatic Graphics Generator</h2>
-        <p>I built Local Art to generate game assets on my computer. I can queue variations of a subject, review the resulting images, and retry a draft while retaining its prompt and seed. A saved queue lets me resume a batch across sessions.</p>
+        <p>I built Local Art to generate character portraits, full-body characters, and loot on my computer. I reviewed this scout beside its transparent cutout and approved it for the game. The batch queue retains the prompt and seed for each image and resumes across sessions.</p>
+        <details class="character-example">
+          <summary>See the character portrait in the generator</summary>
+          <img src="assets/character-portrait-dashboard.webp" width="615" height="614" loading="lazy" alt="The generator dashboard shows an approved dark-haired character portrait framed by blue-white flames, alongside separate loot previews.">
+        </details>
       </article>
       <article class="card">
         <div class="thumb">
