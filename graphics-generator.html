@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Automatic Graphics Generator | Robert Axsom</title>
+  <meta name="description" content="A Windows tool for generating game art in batches with local FLUX models, then reviewing and retrying individual drafts.">
+  <meta property="og:title" content="Automatic Graphics Generator | Robert Axsom">
+  <meta property="og:description" content="A Windows tool for generating game art in batches with local FLUX models, then reviewing and retrying individual drafts.">
+  <meta property="og:image" content="https://r-axsom.github.io/assets/generator-review.webp">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="icon" href="assets/mark.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="frame">
+    <header class="nav"><a class="brand" href="index.html" aria-label="Robert Axsom, portfolio home"><span aria-hidden="true" class="monogram">ra</span><span>Robert Axsom</span></a><nav aria-label="Main navigation"><a href="index.html#work">Projects</a><a href="index.html#about">About</a><a href="mailto:robert.axsom@gmail.com">Contact</a></nav></header>
+    <main id="main">
+      <header class="details-head">
+        <a class="back" href="index.html#work">All projects</a>
+        <div class="kicker">Local AI / game art automation</div>
+        <h1>Automatic Graphics Generator</h1>
+        <p class="lead">I built Local Art to turn a list of game assets into a queue of illustrations I can review. I can generate different versions of a subject, compare the drafts, and retry individual images.</p>
+        <div class="skills"><span class="tag">C# / .NET 9</span><span class="tag">PowerShell / Windows Forms</span><span class="tag">Python</span><span class="tag">FLUX</span></div>
+      </header>
+      <figure class="detail-media">
+        <img src="assets/generator-review.webp" width="756" height="510" style="height:auto" alt="Local Art shows the same teal gemstone ring against white and checkerboard backgrounds in its review gallery.">
+        <figcaption>An unreviewed loot draft on two backgrounds. The checkerboard helps me inspect the transparent edges.</figcaption>
+      </figure>
+      <section class="detail">
+        <h2>Building a batch</h2>
+        <div><p>For a batch, I choose a world, art type, subject, variation, and optional effect in the Windows dashboard. I can also enter a manual prompt for a single idea. The generator runs FLUX models locally, and Python handles image processing. The queue saves its progress so I can pick up where I left off.</p></div>
+      </section>
+      <section class="detail">
+        <h2>Reviewing the drafts</h2>
+        <div><p>The tool runs technical checks and can use a local vision model to flag drafts for review. I decide which images to approve, hold, reject, or retry. Each output retains its prompt, seed, and review metadata so I can trace how a particular asset was made.</p></div>
+      </section>
+      <figure class="detail-media">
+        <img src="assets/generator-controls.webp" width="604" height="642" style="height:auto" loading="lazy" alt="The Local Art dashboard displays four loot drafts and controls for generating a batch.">
+        <figcaption>The batch dashboard shows four generated loot drafts. I can review them before deciding which to keep.</figcaption>
+      </figure>
+      <nav class="detailnav" aria-label="More projects"><a class="textlink" href="index.html#work">All projects</a><a class="textlink" href="hollowmere.html">Next project · The Lanterns of Hollowmere</a></nav>
+    </main>
+    <footer class="footer"><span class="tiny">Robert Axsom · Gulfport, Mississippi</span><a class="textlink" href="mailto:robert.axsom@gmail.com">robert.axsom@gmail.com</a></footer>
+  </div>
+</body>
+</html>
