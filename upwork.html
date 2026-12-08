@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software Projects | Robert Axsom</title>
+  <meta name="description" content="Four software projects by Robert Axsom, from tattoo lettering and 3D printing to a tactical RPG and a World Bank data map.">
+  <meta property="og:title" content="Software Projects | Robert Axsom">
+  <meta property="og:description" content="See Fonterit, 3D Maker V2, The Lanterns of Hollowmere, and an interactive world map.">
+  <meta property="og:image" content="https://r-axsom.github.io/assets/fonterit.webp">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="icon" href="assets/mark.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .project-heading { padding: clamp(2rem, 5vw, 4.5rem) 0; }
+    .project-heading h1 { margin: 0 0 1rem; font-size: clamp(3rem, 7vw, 6rem); }
+    .project-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem 2rem; padding-bottom: 4rem; }
+    .project-gallery article { min-width: 0; }
+    .project-gallery .thumb { aspect-ratio: 16/9; background: #e8eeef; }
+    .project-gallery .thumb img { object-fit: contain; }
+    .project-gallery h2 { margin: .45rem 0 .65rem; font-size: clamp(1.7rem, 3vw, 2.45rem); }
+    .project-gallery .kicker { color: var(--blue); }
+    @media (max-width: 720px) {
+      .project-gallery { grid-template-columns: 1fr; gap: 2.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <header class="frame nav">
+    <span class="brand"><span class="monogram" aria-hidden="true">ra</span>Robert Axsom</span>
+  </header>
+  <main class="frame" id="projects">
+    <div class="details-head project-heading">
+      <h1>Software projects</h1>
+      <p class="lead">I build tools for work I do by hand, including choosing lettering for a stencil and preparing a model for a 3D printer.</p>
+    </div>
+    <div class="project-gallery">
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/fonterit.webp" width="1400" height="772" alt="Fonterit shows two previews of the same lettering on different backgrounds.">
+        </div>
+        <div class="kicker">React · TypeScript · Node.js · Vitest</div>
+        <h2>Fonterit</h2>
+        <p>In my tattoo studio, clients want to see how their own words look in several fonts. I built Fonterit so an artist can enter a phrase once and compare the lettering side by side. Automated tests cover account storage, trial usage, and billing.</p>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/editor.webp" width="1440" height="790" alt="The 3D Maker V2 desktop editor displays a die model beside its filament painting controls.">
+        </div>
+        <div class="kicker">Python · Hunyuan3D · STL / 3MF</div>
+        <h2>3D Maker V2</h2>
+        <p>I built a desktop tool that turns an image into a 3D model using AI on the user’s computer. The editor lets me adjust the mesh and assign filament colors before export. I printed a dog and a die to check how small details and color boundaries came out.</p>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/hollowmere-combat.webp" width="1875" height="1055" loading="lazy" alt="The Adventurer hits the Drowned Regent in a stone arena, with four points of damage shown above the combatants.">
+        </div>
+        <div class="kicker">C# · Godot .NET · Local AI</div>
+        <h2>The Lanterns of Hollowmere</h2>
+        <p>I built a single-player RPG with tactical encounters and a local AI dungeon master. Its four-chapter campaign spans 12 locations and three authored endings. An automated smoke test checks that a new game can reach the final encounter.</p>
+      </article>
+      <article class="card">
+        <div class="thumb">
+          <img src="assets/world-map.webp" width="1200" height="670" loading="lazy" alt="Brazil is selected on a world map with its World Bank country data displayed alongside it.">
+        </div>
+        <div class="kicker">Angular · TypeScript · World Bank API</div>
+        <h2>Interactive World Map</h2>
+        <p>For a software engineering course, I connected an SVG map to the World Bank API. Selecting a country displays its capital, region, income classification, and latest reported exchange rate beside the map.</p>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
